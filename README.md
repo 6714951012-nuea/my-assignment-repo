@@ -2,7 +2,7 @@
 # Chapter 4 - Network Software Design
 
 ## Members
-- YOUR NAME (STUDENT ID)
+- Sudkhet Wannapho 6714951012
 
 ## Exercise 1: Load Balancer (HAProxy + 2 Flask servers)
 ```bash
